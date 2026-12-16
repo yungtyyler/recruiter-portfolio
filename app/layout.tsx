@@ -77,7 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${inter.variable} ${manrope.variable} ${ibmPlexMono.variable} antialiased`}
     >
-      <body className="flex min-h-dvh flex-col">
+      <body id="top" className="flex min-h-dvh flex-col">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-button focus:bg-accent focus:px-6 focus:py-3 focus:text-white"
