@@ -1,13 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import MobileMenu from "./MobileMenu";
+import type { MyLink } from "@/lib/types";
 
-export interface NavLink {
-  url: string;
-  title: string;
-}
-
-export const navLinks: NavLink[] = [
+export const navLinks: MyLink[] = [
   { url: "#work", title: "Work" },
   { url: "#experience", title: "Experience" },
   { url: "#stack", title: "Stack" },

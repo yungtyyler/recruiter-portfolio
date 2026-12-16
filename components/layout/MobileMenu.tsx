@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import type { NavLink } from "./Navbar";
+import type { MyLink } from "@/lib/types";
 
 interface MobileMenuProps {
-  links: NavLink[];
+  links: MyLink[];
 }
 
 const MobileMenu = ({ links }: MobileMenuProps) => {
