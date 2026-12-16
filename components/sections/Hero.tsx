@@ -1,4 +1,5 @@
-import { ArrowDown, ArrowUpRight, Link } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 import { buttonVariants } from "../ui/Button";
 import type { HeroLink } from "@/lib/types";
 import Image from "next/image";

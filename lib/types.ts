@@ -3,8 +3,6 @@ export interface MyLink {
   title: string;
 }
 
-export interface HeroLink {
-  url: string;
-  title: string;
+export interface HeroLink extends MyLink {
   icon?: React.ReactElement;
 }
