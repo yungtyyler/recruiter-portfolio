@@ -1,3 +1,4 @@
+import TrackedLink from "@/components/ui/TrackedLink";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
@@ -20,9 +21,11 @@ const Footer = () => {
 
         {/* Professional links */}
         <nav aria-label="Footer navigation" className="flex items-center gap-6">
-          {footerLinks.map((link, i) => (
-            <a
-              key={i}
+          {footerLinks.map((link) => (
+            <TrackedLink
+              placement="footer"
+              eventName={link.eventName}
+              key={link.url}
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
@@ -35,7 +38,7 @@ const Footer = () => {
                 aria-hidden="true"
                 className="transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
               />
-            </a>
+            </TrackedLink>
           ))}
         </nav>
 

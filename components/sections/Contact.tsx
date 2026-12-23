@@ -5,7 +5,7 @@ const Contact = () => {
   const copyText = "tyler.varzeas@gmail.com";
 
   return (
-    <section className="section page-gutters" id="experience">
+    <section className="section page-gutters" id="contact">
       <div className="page-container">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           <div>

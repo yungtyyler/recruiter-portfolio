@@ -3,7 +3,11 @@ export interface MyLink {
   title: string;
 }
 
-export interface HeroLink extends MyLink {
+export interface ProfessionalLink extends MyLink {
+  eventName: "github_click" | "linkedin_click" | "resume_download";
+}
+
+export interface HeroLink extends ProfessionalLink {
   icon?: React.ReactElement;
 }
 

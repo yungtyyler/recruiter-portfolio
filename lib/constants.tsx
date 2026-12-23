@@ -1,5 +1,5 @@
 import { ArrowUpRight, ArrowDown } from "lucide-react";
-import type { Degree, HeroLink, Job, MyLink, Project } from "./types";
+import type { Degree, HeroLink, Job, MyLink, ProfessionalLink, Project } from "./types";
 
 export const siteConfig = {
   name: "Tyler Varzeas",
@@ -12,32 +12,38 @@ export const siteConfig = {
 export const heroLinks: HeroLink[] = [
   {
     title: "GitHub",
+    eventName: "github_click",
     url: "https://github.com/yungtyyler",
     icon: <ArrowUpRight size={18} aria-hidden="true" className="place-self-center" />,
   },
   {
     title: "LinkedIn",
+    eventName: "linkedin_click",
     url: "https://www.linkedin.com/in/tyler-varzeas",
     icon: <ArrowUpRight size={18} aria-hidden="true" className="place-self-center" />,
   },
   {
     title: "Resume",
+    eventName: "resume_download",
     url: "/resume.pdf",
     icon: <ArrowDown size={18} aria-hidden="true" className="place-self-center" />,
   },
 ];
 
-export const footerLinks: MyLink[] = [
+export const footerLinks: ProfessionalLink[] = [
   {
     title: "GitHub",
+    eventName: "github_click",
     url: "https://github.com/yungtyyler",
   },
   {
     title: "LinkedIn",
+    eventName: "linkedin_click",
     url: "https://www.linkedin.com/in/tyler-varzeas",
   },
   {
     title: "Resume",
+    eventName: "resume_download",
     url: "/resume.pdf",
   },
 ];
@@ -74,7 +80,7 @@ export const projects: Project[] = [
     architecture:
       "Designed a relational PostgreSQL database using Prisma, with server-side validation and a Next.js interface for managing sample lifecycles.",
     technologyUsed: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS"],
-    liveLink: "laboratory-sample-tracker-client.vercel.app",
+    liveLink: "https://laboratory-sample-tracker-client.vercel.app",
     githubLink: "https://github.com/yungtyyler/",
   },
   {

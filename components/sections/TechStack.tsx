@@ -1,6 +1,6 @@
 const TechStack = () => {
   return (
-    <section className="section page-gutters" id="experience">
+    <section className="section page-gutters" id="stack">
       <div className="page-container">
         <div className="flex flex-col gap-6">
           <span className="section-subheader">Core tech stack</span>

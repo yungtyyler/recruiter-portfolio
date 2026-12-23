@@ -36,6 +36,10 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`,
   },
 
+  alternates: {
+    canonical: "/",
+  },
+
   description: siteConfig.description,
 
   authors: {
@@ -46,6 +50,7 @@ export const metadata: Metadata = {
   creator: siteConfig.name,
 
   openGraph: {
+    url: siteConfig.url,
     type: "website",
     locale: "en_US",
     siteName: siteConfig.name,
@@ -65,6 +70,24 @@ export const metadata: Metadata = {
   },
 };
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Tyler Varzeas",
+  url: "https://tylervarzeas.com",
+  jobTitle: "Full-Stack Software Engineer",
+  sameAs: ["https://github.com/yungtyyler", "https://www.linkedin.com/in/tyler-varzeas"],
+  knowsAbout: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "REST APIs",
+    "Software Engineering",
+    "Web Development",
+  ],
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -73,6 +96,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM_ID ?? ""} />
       <body id="top" className="flex min-h-dvh flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-button focus:bg-accent focus:px-6 focus:py-3 focus:text-white"

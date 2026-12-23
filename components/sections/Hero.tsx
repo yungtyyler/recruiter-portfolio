@@ -1,5 +1,6 @@
+import TrackedLink from "@/components/ui/TrackedLink";
 import { ArrowUpRight } from "lucide-react";
-import Link from "next/link";
+
 import { buttonVariants } from "../ui/Button";
 import { heroLinks } from "@/lib/constants";
 import Image from "next/image";
@@ -18,7 +19,9 @@ const Hero = () => {
             intuitive interfaces to reliable APIs and relational databases.
           </p>
 
-          <a
+          <TrackedLink
+            placement="hero"
+            eventName="schedule_call_click"
             href="https://calendly.com/tyler-varzeas/30min"
             target="_blank"
             rel="noopener noreferrer"
@@ -29,19 +32,21 @@ const Hero = () => {
           >
             Schedule a Call
             <ArrowUpRight aria-hidden="true" />
-          </a>
+          </TrackedLink>
 
           <div className="flex items-center gap-3">
-            {heroLinks.map((link, i) => (
-              <Link
+            {heroLinks.map((link) => (
+              <TrackedLink
+                placement="hero"
+                eventName={link.eventName}
                 className="flex gap-1 border-b border-border pb-2 text-secondary-text hover:border-primary-text hover:text-primary-text"
                 href={link.url}
-                key={i}
+                key={link.url}
               >
                 {link.title}
 
                 {link.icon}
-              </Link>
+              </TrackedLink>
             ))}
           </div>
         </div>

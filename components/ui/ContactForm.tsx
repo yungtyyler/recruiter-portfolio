@@ -3,9 +3,20 @@
 import { useForm, ValidationError } from "@formspree/react";
 import { sendGTMEvent } from "@next/third-parties/google";
 import Button from "./Button";
+import { useEffect } from "react";
 
 const ContactForm = () => {
   const [state, handleSubmit] = useForm("myegoned");
+
+  useEffect(() => {
+    if (state.succeeded) {
+      sendGTMEvent({
+        event: "form_submission",
+        form_name: "contact_us",
+        lead_type: "general_inquiry",
+      });
+    }
+  }, [state.succeeded]);
 
   if (state.succeeded) {
     return (
@@ -83,13 +94,6 @@ const ContactForm = () => {
         <Button
           type="submit"
           disabled={state.submitting}
-          onClick={() =>
-            sendGTMEvent({
-              event: "form_submission",
-              form_name: "contact_us",
-              lead_type: "general_inquiry",
-            })
-          }
           className="w-full cursor-pointer sm:w-auto"
         >
           {state.submitting ? "Sending..." : "Send Message"}

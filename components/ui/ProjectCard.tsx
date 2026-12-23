@@ -1,3 +1,4 @@
+import TrackedLink from "@/components/ui/TrackedLink";
 import type { Project } from "@/lib/types";
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
@@ -63,7 +64,10 @@ const ProjectCard = (project: Project) => {
       {/* Live Links */}
       <div className="project-cards__links">
         {liveLink && (
-          <a
+          <TrackedLink
+            placement="projects"
+            project={title}
+            eventName="project_click"
             href={liveLink}
             target="_blank"
             rel="noopener noreferrer"
@@ -71,11 +75,14 @@ const ProjectCard = (project: Project) => {
           >
             View Project
             <ArrowUpRight size={18} aria-hidden="true" />
-          </a>
+          </TrackedLink>
         )}
 
         {githubLink && (
-          <a
+          <TrackedLink
+            placement="projects"
+            project={title}
+            eventName="github_click"
             href={githubLink}
             target="_blank"
             rel="noopener noreferrer"
@@ -83,7 +90,7 @@ const ProjectCard = (project: Project) => {
           >
             GitHub
             <ArrowUpRight size={18} aria-hidden="true" />
-          </a>
+          </TrackedLink>
         )}
       </div>
     </div>
