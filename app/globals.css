@@ -6,8 +6,8 @@
   --color-card-surface: #ffffff;
   --color-primary-text: #111827;
   --color-secondary-text: #526074;
-  --color-accent: #2454e6;
-  --color-accent-hover: #1d43b8;
+  --color-accent: #5d3fd3;
+  --color-accent-hover: #4127aa;
   --color-border: #dce1e8;
   --color-tag-background: #f1f3f6;
 
@@ -18,7 +18,7 @@
   --text-hero--font-weight: 800;
 
   /* Section headings */
-  --text-section: clamp(2rem, 3.5vw, 2.5rem);
+  --text-section: clamp(2.5rem, 3.5vw, 3rem);
   --text-section--line-height: 1.15;
   --text-section--letter-spacing: -0.035em;
   --text-section--font-weight: 700;
@@ -27,7 +27,7 @@
   --text-card-title: clamp(1.375rem, 2vw, 1.5rem);
   --text-card-title--line-height: 1.25;
   --text-card-title--letter-spacing: -0.025em;
-  --text-card-title--font-weight: 700;
+  --text-card-title--font-weight: 800;
 
   /* Hero description */
   --text-lead: clamp(1.125rem, 1.5vw, 1.25rem);
@@ -64,7 +64,7 @@
   --spacing-section: 6rem;
   --spacing-section-mobile: 4rem;
   --spacing-hero: 7rem;
-  --spacing-hero-mobile: 4.5rem;
+  --spacing-hero-mobile: 3.5rem;
   --spacing-card: 1.75rem;
 
   /* Border radius */
@@ -156,7 +156,7 @@
   }
 
   .section {
-    @apply py-section-mobile lg:py-section;
+    @apply border-t bg-background/90 py-section-mobile backdrop-blur-md lg:py-section;
   }
 
   .hero-section {
@@ -164,6 +164,70 @@
   }
 
   .section-header {
-    @apply mb-8 lg:mb-10;
+    @apply mb-8 text-section lg:mb-10;
+  }
+
+  .section-subheader {
+    @apply font-mono text-secondary-text uppercase;
+  }
+
+  .project-cards__container {
+    @apply grid grid-cols-1 gap-6 sm:grid-cols-2 md:mt-8 lg:grid-cols-3;
+  }
+
+  .project-cards__card {
+    @apply row-span-6 grid grid-rows-subgrid rounded-2xl border border-border bg-white p-6;
+
+    .project-cards__title {
+      @apply my-4 text-card-title;
+    }
+
+    .project-cards__subheader {
+      @apply font-mono;
+    }
+
+    .project-cards__description {
+      @apply text-secondary-text;
+    }
+
+    .project-cards__image-container {
+      @apply rounded-xl border bg-background p-8;
+    }
+
+    .project-cards__intro {
+      @apply border-b pb-6;
+    }
+
+    .project-cards__project-bg-container {
+      @apply grid grid-cols-1 items-start gap-2 md:grid-cols-8;
+    }
+
+    .project-cards__project-bg-name {
+      @apply font-mono text-sm font-normal text-secondary-text uppercase;
+    }
+
+    .project-cards__technologies {
+      @apply flex flex-wrap content-start items-start gap-2 border-b pb-6;
+    }
+
+    .project-cards__tech-item {
+      @apply rounded-lg border border-border px-2 py-1 font-mono text-sm font-normal;
+    }
+
+    .project-cards__links {
+      @apply flex items-center justify-between gap-4;
+    }
+  }
+
+  .experience-card__container {
+    @apply rounded-xl border border-border bg-white p-8;
+  }
+
+  .experience-card__list {
+    @apply space-y-8 border-l border-border;
+
+    .experience-card__list-item {
+      @apply relative flex flex-col gap-2 pl-6 before:absolute before:top-2 before:left-[-5.5px] before:size-2.5 before:rounded-full before:bg-accent before:ring-4 before:ring-white before:content-[''];
+    }
   }
 }

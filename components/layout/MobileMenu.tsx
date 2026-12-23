@@ -4,11 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import type { MyLink } from "@/lib/types";
-
-interface MobileMenuProps {
-  links: MyLink[];
-}
+import type { MobileMenuProps } from "@/lib/types";
 
 const MobileMenu = ({ links }: MobileMenuProps) => {
   const [isOpen, setIsOpen] = useState(false);

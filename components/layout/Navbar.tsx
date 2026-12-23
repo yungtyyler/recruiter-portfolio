@@ -1,14 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import MobileMenu from "./MobileMenu";
-import type { MyLink } from "@/lib/types";
-
-export const navLinks: MyLink[] = [
-  { url: "#work", title: "Work" },
-  { url: "#experience", title: "Experience" },
-  { url: "#stack", title: "Stack" },
-  { url: "#contact", title: "Contact" },
-];
+import { navLinks } from "@/lib/constants";
 
 const Navbar = () => {
   return (

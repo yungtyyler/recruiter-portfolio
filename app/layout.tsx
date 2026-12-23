@@ -6,6 +6,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { siteConfig } from "@/lib/constants";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -25,14 +26,6 @@ const ibmPlexMono = IBM_Plex_Mono({
   variable: "--font-ibm-plex-mono",
   display: "swap",
 });
-
-export const siteConfig = {
-  name: "Tyler Varzeas",
-  title: "Tyler Varzeas | Full-Stack Software Engineer",
-  description:
-    "Full-stack software engineer based in Spokane, WA, building scalable web applications with React, Next.js, TypeScript, REST APIs, and PostgreSQL.",
-  url: "https://tylervarzeas.com",
-};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),

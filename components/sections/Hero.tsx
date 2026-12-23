@@ -1,39 +1,17 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { buttonVariants } from "../ui/Button";
-import type { HeroLink } from "@/lib/types";
+import { heroLinks } from "@/lib/constants";
 import Image from "next/image";
-
-const heroLinks: HeroLink[] = [
-  {
-    title: "GitHub",
-    url: "https://github.com/yungtyyler",
-    icon: <ArrowUpRight size={18} aria-hidden="true" className="place-self-center" />,
-  },
-  {
-    title: "LinkedIn",
-    url: "https://www.linkedin.com/in/tyler-varzeas",
-    icon: <ArrowUpRight size={18} aria-hidden="true" className="place-self-center" />,
-  },
-  {
-    title: "Resume",
-    url: "/resume.pdf",
-    icon: <ArrowDown size={18} aria-hidden="true" className="place-self-center" />,
-  },
-];
 
 const Hero = () => {
   return (
     <section className="hero-section page-gutters">
       <div className="page-container gap-4 md:flex md:items-center md:justify-between">
         <div className="flex flex-col gap-6">
-          <span className="font-mono text-nav text-accent">Tyler Varzeas</span>
+          <h1 className="text-hero">Tyler Varzeas</h1>
 
-          <h1 className="text-hero">
-            Full-Stack
-            <br />
-            Software Engineer
-          </h1>
+          <span className="font-mono text-nav text-accent">Full-Stack Software Engineer</span>
 
           <p className="max-w-reading text-lead text-secondary-text">
             I build scalable web applications with React, Next.js, and TypeScript, connecting

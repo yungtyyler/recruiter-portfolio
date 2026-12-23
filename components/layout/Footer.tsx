@@ -1,24 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
-import type { MyLink } from "@/lib/types";
+import { footerLinks } from "@/lib/constants";
 
 const currentYear = new Date().getFullYear();
-
-const footerLinks: MyLink[] = [
-  {
-    title: "GitHub",
-    url: "https://github.com/yungtyyler",
-  },
-  {
-    title: "LinkedIn",
-    url: "https://www.linkedin.com/in/tyler-varzeas",
-  },
-  {
-    title: "Resume",
-    url: "/resume.pdf",
-  },
-];
 
 const Footer = () => {
   return (

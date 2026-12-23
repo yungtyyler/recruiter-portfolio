@@ -3,5 +3,5 @@
   <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#c9d2e1"/></pattern>
 </defs>
 <rect width="100%" height="100%" fill="url(#grid)"/>
-<rect x="56" y="23" width="208" height="130" rx="10" fill="#fff" stroke="#aab9d4"/><rect x="68" y="35" width="184" height="84" rx="6" fill="#edf3ff" stroke="none"/><circle cx="160" cy="77" r="21" fill="#2454e6"/><path d="M155 68l14 9 -14 9z" fill="white"/><path d="M72 136h176" fill="none" stroke="#dce1e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 136h110" fill="none" stroke="#2454e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="182" cy="136" r="5" fill="#2454e6"/>
+<rect x="56" y="23" width="208" height="130" rx="10" fill="#fff" stroke="#aab9d4"/><rect x="68" y="35" width="184" height="84" rx="6" fill="#edf3ff" stroke="none"/><circle cx="160" cy="77" r="21" fill="#5d3fd3"/><path d="M155 68l14 9 -14 9z" fill="white"/><path d="M72 136h176" fill="none" stroke="#dce1e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 136h110" fill="none" stroke="#5d3fd3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="182" cy="136" r="5" fill="#5d3fd3"/>
 </svg>
