@@ -39,3 +39,8 @@ export interface Degree {
   graduated?: boolean;
   logo?: string;
 }
+
+export interface CopyButtonProps {
+  text: string;
+  label?: string;
+}
