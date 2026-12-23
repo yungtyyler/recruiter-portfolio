@@ -1,6 +1,7 @@
 import Experience from "@/components/sections/Experience";
 import Hero from "@/components/sections/Hero";
 import Projects from "@/components/sections/Projects";
+import TechStack from "@/components/sections/TechStack";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Projects />
       <Experience />
+      <TechStack />
     </>
   );
 }
