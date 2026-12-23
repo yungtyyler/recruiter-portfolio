@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import MobileMenu from "./MobileMenu";
 import { navLinks } from "@/lib/constants";
+import ThemeToggle from "../ui/ThemeToggle";
 
 const Navbar = () => {
   return (
@@ -29,6 +30,8 @@ const Navbar = () => {
             </Link>
           ))}
         </div>
+
+        <ThemeToggle />
 
         {/* Mobile navigation */}
         <MobileMenu links={navLinks} />

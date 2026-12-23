@@ -1,16 +1,32 @@
 @import "tailwindcss";
 
-@theme {
-  /* Colors */
-  --color-background: #f7f8fa;
-  --color-card-surface: #ffffff;
-  --color-primary-text: #111827;
-  --color-secondary-text: #526074;
-  --color-accent: #5d3fd3;
-  --color-accent-hover: #4127aa;
-  --color-border: #dce1e8;
-  --color-tag-background: #f1f3f6;
+@custom-variant dark (&:where(.dark, .dark *));
 
+:root {
+  --background: #f7f8fa;
+  --card-surface: #ffffff;
+  --primary-text: #111827;
+  --secondary-text: #526074;
+  --accent: #5d3fd3;
+  --accent-hover: #4127aa;
+  --accent-foreground: #ffffff;
+  --border: #dce1e8;
+  --tag-background: #f1f3f6;
+}
+
+.dark {
+  --background: #0d0d12;
+  --card-surface: #16161e;
+  --primary-text: #f4f4f7;
+  --secondary-text: #a1a1b5;
+  --accent: #a78bfa;
+  --accent-hover: #c4b5fd;
+  --accent-foreground: #110d20;
+  --border: #2b2b38;
+  --tag-background: #22222e;
+}
+
+@theme {
   /* Hero heading */
   --text-hero: clamp(2.75rem, 6vw, 4.5rem);
   --text-hero--line-height: 1.08;
@@ -83,6 +99,17 @@
 }
 
 @theme inline {
+  /* Colors */
+  --color-background: var(--background);
+  --color-card-surface: var(--card-surface);
+  --color-primary-text: var(--primary-text);
+  --color-secondary-text: var(--secondary-text);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-tag-background: var(--tag-background);
+
   /* Font families */
   --font-sans: var(--font-inter), sans-serif;
   --font-heading: var(--font-manrope), sans-serif;
@@ -176,7 +203,7 @@
   }
 
   .project-cards__card {
-    @apply row-span-6 grid grid-rows-subgrid rounded-2xl border border-border bg-white p-6;
+    @apply row-span-6 grid grid-rows-subgrid rounded-2xl border border-border bg-card-surface p-6;
 
     .project-cards__title {
       @apply my-4 text-card-title;
@@ -220,14 +247,14 @@
   }
 
   .experience-card__container {
-    @apply rounded-xl border border-border bg-white p-8;
+    @apply rounded-xl border border-border bg-card-surface p-8;
   }
 
   .experience-card__list {
     @apply space-y-8 border-l border-border;
 
     .experience-card__list-item {
-      @apply relative flex flex-col gap-2 pl-6 before:absolute before:top-2 before:left-[-5.5px] before:size-2.5 before:rounded-full before:bg-accent before:ring-4 before:ring-white before:content-[''];
+      @apply relative flex flex-col gap-2 pl-6 before:absolute before:top-2 before:left-[-5.5px] before:size-2.5 before:rounded-full before:bg-accent before:ring-4 before:ring-card-surface before:content-[''];
     }
   }
 }

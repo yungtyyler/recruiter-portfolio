@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import "./globals.css";
+import ThemeProvider from "@/components/providers/ThemeProvider";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { siteConfig } from "@/lib/constants";
@@ -92,31 +93,33 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${inter.variable} ${manrope.variable} ${ibmPlexMono.variable} antialiased`}
     >
       <GoogleTagManager gtmId={process.env.NEXT_PUBLIC_GTM_ID ?? ""} />
       <body id="top" className="flex min-h-dvh flex-col">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
-          }}
-        />
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-button focus:bg-accent focus:px-6 focus:py-3 focus:text-white"
-        >
-          Skip to content
-        </a>
+        <ThemeProvider>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(personSchema).replace(/</g, "\\u003c"),
+            }}
+          />
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-button focus:bg-accent focus:px-6 focus:py-3 focus:text-white"
+          >
+            Skip to content
+          </a>
 
-        <Navbar />
+          <Navbar />
 
-        <main id="main-content" tabIndex={-1} className="flex-1">
-          {children}
-        </main>
+          <main id="main-content" tabIndex={-1} className="flex-1">
+            {children}
+          </main>
 
-        <Footer />
-
+          <Footer />
+        </ThemeProvider>
         <Analytics />
         <SpeedInsights />
       </body>

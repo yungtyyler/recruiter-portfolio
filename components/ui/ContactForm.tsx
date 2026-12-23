@@ -20,7 +20,7 @@ const ContactForm = () => {
 
   if (state.succeeded) {
     return (
-      <div className="rounded-lg border border-border bg-white p-5 sm:p-6">
+      <div className="rounded-lg border border-border bg-card-surface p-5 sm:p-6">
         <h2 className="text-xl font-semibold">Request sent</h2>
         <p className="mt-3 text-sm leading-relaxed text-secondary-text">
           Thanks, I got your message. I&apos;ll read through the details and follow up soon.
@@ -33,7 +33,7 @@ const ContactForm = () => {
     <form
       id="contact-form"
       onSubmit={handleSubmit}
-      className="rounded-xl border border-border bg-white p-5 sm:p-6"
+      className="rounded-xl border border-border bg-card-surface p-5 sm:p-6"
     >
       <input type="hidden" name="_subject" value="Contact me today" />
 
@@ -45,7 +45,7 @@ const ContactForm = () => {
             name="name"
             autoComplete="name"
             placeholder="Your name"
-            className="w-full rounded-lg border border-border bg-white px-4 py-3 text-sm transition-colors outline-none placeholder:text-secondary-text/70 hover:border-border/80 focus:border-border"
+            className="w-full rounded-lg border border-border bg-card-surface px-4 py-3 text-sm transition-colors outline-none placeholder:text-secondary-text/70 hover:border-border/80 focus:border-border"
           />
           <ValidationError
             field="name"
@@ -62,7 +62,7 @@ const ContactForm = () => {
             type="email"
             autoComplete="email"
             placeholder="you@company.com"
-            className="w-full rounded-lg border border-border bg-white px-4 py-3 text-sm transition-colors outline-none placeholder:text-secondary-text/70 hover:border-border/80 focus:border-border"
+            className="w-full rounded-lg border border-border bg-card-surface px-4 py-3 text-sm transition-colors outline-none placeholder:text-secondary-text/70 hover:border-border/80 focus:border-border"
           />
           <ValidationError
             field="email"
@@ -79,7 +79,7 @@ const ContactForm = () => {
           name="message"
           rows={5}
           placeholder="What are you working on?"
-          className="w-full resize-none rounded-lg border border-border bg-white px-4 py-3 text-sm leading-relaxed transition-colors outline-none placeholder:text-secondary-text/70 hover:border-border/80 focus:border-border"
+          className="w-full resize-none rounded-lg border border-border bg-card-surface px-4 py-3 text-sm leading-relaxed transition-colors outline-none placeholder:text-secondary-text/70 hover:border-border/80 focus:border-border"
         />
         <ValidationError
           field="message"

@@ -20,7 +20,7 @@ const CopyEmailField = ({ text, label = "Copy" }: CopyButtonProps) => {
     <button
       type="button"
       onClick={handleCopy}
-      className="rounded-xl border border-border bg-white px-4 py-3 text-lg font-semibold"
+      className="rounded-xl border border-border bg-card-surface px-4 py-3 text-lg font-semibold"
     >
       {copied ? "Copied!" : label}
     </button>

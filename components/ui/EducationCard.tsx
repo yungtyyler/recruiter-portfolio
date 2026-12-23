@@ -15,7 +15,7 @@ const EducationCard = ({ degrees }: { degrees: Degree[] }) => {
                   src={logo}
                   width={50}
                   height={50}
-                  className="h-full w-full max-w-12.5 object-cover"
+                  className="h-full w-full max-w-12.5 rounded-xl bg-white object-cover p-2"
                 />
               )}
               <h4 className="mt-4 mb-6 text-2xl font-extrabold">

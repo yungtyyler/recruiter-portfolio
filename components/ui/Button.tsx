@@ -13,7 +13,7 @@ export const buttonVariants = cva(
   {
     variants: {
       variant: {
-        primary: ["bg-accent text-white", "hover:bg-accent-hover"],
+        primary: ["bg-accent text-accent-foreground", "hover:bg-accent-hover"],
         secondary: [
           "border bg-card-surface text-primary-text",
           "hover:border-accent hover:text-accent",
