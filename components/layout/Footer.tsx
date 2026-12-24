@@ -1,5 +1,5 @@
 import TrackedLink from "@/components/ui/TrackedLink";
-import Image from "next/image";
+import ThemedImage from "@/components/ui/ThemedImage";
 import Link from "next/link";
 import { ArrowUp, ArrowUpRight } from "lucide-react";
 import { footerLinks } from "@/lib/constants";
@@ -13,7 +13,7 @@ const Footer = () => {
         {/* Branding */}
         <div className="flex items-center gap-3">
           <Link href="/" aria-label="Tyler Varzeas homepage">
-            <Image src="/brand/tv.svg" alt="" width={32} height={32} />
+            <ThemedImage src="/brand/tv.svg" alt="" width={32} height={32} />
           </Link>
 
           <p className="text-sm text-secondary-text">&copy; {currentYear} Tyler Varzeas</p>

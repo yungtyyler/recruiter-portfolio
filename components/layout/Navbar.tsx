@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import ThemedImage from "@/components/ui/ThemedImage";
 import MobileMenu from "./MobileMenu";
 import { navLinks } from "@/lib/constants";
 import ThemeToggle from "../ui/ThemeToggle";
@@ -13,7 +13,7 @@ const Navbar = () => {
       >
         {/* Branding */}
         <Link href="/" className="flex items-center gap-3">
-          <Image src="/brand/tv.svg" alt="" width={40} height={40} />
+          <ThemedImage src="/brand/tv.svg" alt="" width={40} height={40} />
 
           <span className="font-heading text-lg font-extrabold tracking-tight">Tyler Varzeas</span>
         </Link>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="176" viewBox="0 0 320 176" role="img" aria-label="Episode player with saved viewing progress">
+<defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#353344"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect x="56" y="23" width="208" height="130" rx="10" fill="#1e1e2b" stroke="#696484"/><rect x="68" y="35" width="184" height="84" rx="6" fill="#302946" stroke="none"/><circle cx="160" cy="77" r="21" fill="#a78bfa"/><path d="M155 68l14 9 -14 9z" fill="#110d20"/><path d="M72 136h176" fill="none" stroke="#47435a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 136h110" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="182" cy="136" r="5" fill="#a78bfa"/>
+</svg>

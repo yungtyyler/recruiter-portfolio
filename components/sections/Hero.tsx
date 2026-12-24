@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 import { buttonVariants } from "../ui/Button";
 import { heroLinks } from "@/lib/constants";
-import Image from "next/image";
+import ThemedImage from "@/components/ui/ThemedImage";
 
 const Hero = () => {
   return (
@@ -51,7 +51,7 @@ const Hero = () => {
           </div>
         </div>
 
-        <Image
+        <ThemedImage
           src="/illustrations/architecture.svg"
           alt="Full-stack application architecture showing React, Next.js, TypeScript REST APIs, and PostgreSQL"
           width={464}

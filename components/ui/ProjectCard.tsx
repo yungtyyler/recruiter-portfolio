@@ -1,7 +1,7 @@
 import TrackedLink from "@/components/ui/TrackedLink";
 import type { Project } from "@/lib/types";
 import { ArrowUpRight } from "lucide-react";
-import Image from "next/image";
+import ThemedImage from "@/components/ui/ThemedImage";
 
 const ProjectCard = (project: Project) => {
   const {
@@ -20,7 +20,7 @@ const ProjectCard = (project: Project) => {
     <div className="project-cards__card">
       {/* Image */}
       <div className="project-cards__image-container">
-        <Image
+        <ThemedImage
           alt={`${title} illustration`}
           src={imageUrl}
           width={320}
